@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f7f5f1;
+  color: #1c1a17;
+  font-feature-settings: 'ss01';
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Thin rule used between the two facts */
+.meet-rule {
+  background: linear-gradient(to bottom, transparent, rgba(28, 26, 23, 0.18), transparent);
+}
+
+@media (max-width: 767px) {
+  .meet-rule {
+    background: linear-gradient(to right, transparent, rgba(28, 26, 23, 0.18), transparent);
+  }
+}

@@ -1,0 +1,360 @@
+[
+  {
+    "id": "eu-conference",
+    "title": "European eczema conference talk: avoidance, moisturization, prescription, management",
+    "org": "",
+    "year": null,
+    "url": "",
+    "evidence": "clinical",
+    "verified": false,
+    "supports": "Four pillars presented together as one plan",
+    "note": "Dan to supply event, year, speaker, session"
+  },
+  {
+    "id": "aad-topical-2023",
+    "title": "Guidelines of care for the management of atopic dermatitis in adults with topical therapies",
+    "org": "American Academy of Dermatology (JAAD)",
+    "year": 2023,
+    "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis",
+    "doi": "10.1016/j.jaad.2022.12.029",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Strong recommendation for moisturizers alongside topical steroids, calcineurin inhibitors, PDE-4 and JAK inhibitors"
+  },
+  {
+    "id": "aad-systemic-2023",
+    "title": "Guidelines of care for atopic dermatitis: phototherapy and systemic therapies (with 2025 focused update)",
+    "org": "American Academy of Dermatology (JAAD)",
+    "year": 2023,
+    "url": "https://aad.org/guidelines/ad",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Upper rungs of the ladder; recommends against systemic corticosteroids"
+  },
+  {
+    "id": "euroguiderm-emollients",
+    "title": "EuroGuiDerm guideline on atopic eczema: basic emollients and moisturizers",
+    "org": "European Dermatology Forum / EuroGuiDerm",
+    "year": 2022,
+    "url": "https://guidelines.edf.one//uploads/attachments/cl485y15k009csjjnxy8fr36v-6-basic-emollients-jun-2022.pdf",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Basic emollient therapy is the essence of every treatment of atopic eczema; apply right after bathing (soak and seal); basic therapy includes avoiding irritants"
+  },
+  {
+    "id": "euroguiderm-part2",
+    "title": "European guideline (EuroGuiDerm) on atopic eczema, part II: non-systemic treatments",
+    "org": "JEADV",
+    "year": 2022,
+    "url": "https://portal.fis.tum.de/en/publications/european-guideline-euroguiderm-on-atopic-eczema-part-ii-non-syste/",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Covers avoiding provocation factors, educational interventions, patient perspective"
+  },
+  {
+    "id": "aaaai-acaai-2023",
+    "title": "Atopic dermatitis (eczema) guidelines: 2023 AAAAI/ACAAI Joint Task Force on Practice Parameters",
+    "org": "Annals of Allergy, Asthma & Immunology",
+    "year": 2023,
+    "url": "https://www.annallergy.org/article/S1081-1206(23)01455-2/fulltext",
+    "doi": "10.1016/j.anai.2023.11.009",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "25 recommendations including moisturization; OTC moisturizers over prescription moisturizers; patient-friendly handouts in eAppendix"
+  },
+  {
+    "id": "aafp-aaaai-summary",
+    "title": "Atopic Dermatitis: Updated Guidelines From the AAAAI/ACAAI Joint Task Force",
+    "org": "American Family Physician",
+    "year": 2024,
+    "url": "https://www.aafp.org/pubs/afp/issues/2024/1000/practice-guidelines-atopic-dermatitis.html",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Readable summary table of the AAAAI/ACAAI recommendations"
+  },
+  {
+    "id": "nice-cg57",
+    "title": "Atopic eczema in under 12s: diagnosis and management (CG57)",
+    "org": "NICE (UK)",
+    "year": 2007,
+    "url": "https://www.nice.org.uk/guidance/cg57/chapter/1-guidance",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Emollients are the basis of management and should always be used, even when clear; stepped care; consider allergic contact dermatitis when controlled eczema worsens or topical treatments cause reactions; education section",
+    "note": "Children under 12. Use for principle, not adult dosing of anything."
+  },
+  {
+    "id": "nice-cg57-patients",
+    "title": "Treating your child's atopic eczema (NICE patient information)",
+    "org": "NICE (UK)",
+    "year": 2023,
+    "url": "https://www.nice.org.uk/guidance/cg57/ifp/chapter/Treating-your-childs-atopic-eczema",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Plain-language emollient guidance: daily, generous, more than other treatments, unperfumed"
+  },
+  {
+    "id": "staab-bmj-2006",
+    "title": "Age related, structured educational programmes for the management of atopic dermatitis in children and adolescents: multicentre RCT",
+    "org": "BMJ",
+    "year": 2006,
+    "url": "https://www.bmj.com/content/332/7547/933.full",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Six-week structured education program, seven German hospitals, 823 participants; severity improved more than controls at one year"
+  },
+  {
+    "id": "lapsley-bmj-2006",
+    "title": "The double benefits of educational programmes for patients with eczema (editorial)",
+    "org": "BMJ",
+    "year": 2006,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1444838",
+    "evidence": "opinion",
+    "verified": true,
+    "supports": "A typical 10-minute UK GP appointment is not enough time for the education eczema management needs"
+  },
+  {
+    "id": "eczema-care-online-bmj",
+    "title": "Eczema Care Online behavioural interventions to support self-care: two pragmatic RCTs",
+    "org": "BMJ",
+    "year": 2022,
+    "url": "https://research-information.bris.ac.uk/en/publications/eczema-care-online-behavioural-interventions-to-support-self-care/",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "A free website for self-management improved eczema severity over usual care; closest existing precedent for this tool"
+  },
+  {
+    "id": "eczema-care-online-site",
+    "title": "Eczema Care Online",
+    "org": "University of Southampton / NIHR",
+    "year": null,
+    "url": "https://www.eczemacareonline.org.uk",
+    "evidence": "clinical",
+    "verified": false,
+    "supports": "Further reading link",
+    "note": "URL taken from the trial paper; confirm it loads"
+  },
+  {
+    "id": "ad-education-scoping",
+    "title": "Patient education in atopic dermatitis: a scoping review",
+    "org": "Allergy, Asthma & Clinical Immunology",
+    "year": 2023,
+    "url": "https://aacijournal.biomedcentral.com/articles/10.1186/s13223-023-00844-w",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Overview of education trials and outcomes"
+  },
+  {
+    "id": "namcs-otc-moisturizer",
+    "title": "Trends in the use of topical over the counter products in the management of dermatologic disease in the United States",
+    "org": "Dermatology Online Journal (NAMCS 1989-2008)",
+    "year": null,
+    "url": "https://escholarship.org/uc/item/3pk0x5zv",
+    "evidence": "research",
+    "verified": true,
+    "supports": "Moisturizers recorded in 16.1% of dermatologist visits for atopic dermatitis and 1.7% for seborrheic dermatitis",
+    "note": "Show caveat: survey records what was documented, may undercount verbal advice"
+  },
+  {
+    "id": "visit-duration-namcs",
+    "title": "Is the duration of skin disease visits decreasing in the United States?",
+    "org": "Dermatology Online Journal (NAMCS 1993-2010)",
+    "year": null,
+    "url": "https://escholarship.org/uc/item/449576gx",
+    "evidence": "research",
+    "verified": true,
+    "supports": "Dermatologist visits for skin disease averaged about 15 minutes"
+  },
+  {
+    "id": "open-payments-jamaderm-2016",
+    "title": "Exploring the Industry-Dermatologist Financial Relationship: Insight From the Open Payment Data",
+    "org": "JAMA Dermatology",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27706478/",
+    "evidence": "research",
+    "verified": true,
+    "supports": "Top 15 paying companies were all pharmaceutical manufacturers, 81% of payments to dermatologists",
+    "note": "Pair with the finding that most individual payments were small; payments concentrate in a few clinicians"
+  },
+  {
+    "id": "open-payments-cutis-2024",
+    "title": "Trends in Industry Payments to Dermatologists: 5-Year Analysis of Open Payments Data (2017-2021)",
+    "org": "Cutis",
+    "year": 2024,
+    "url": "https://www.mdedge.com/content/trends-industry-payments-dermatologists-5-year-analysis-open-payments-data-2017-2021/page/0/1",
+    "evidence": "research",
+    "verified": true,
+    "supports": "$278 million in industry payments to dermatologists over 5 years"
+  },
+  {
+    "id": "payments-prescribing-tnf",
+    "title": "Impact of Industry Payments on Prescribing Patterns for TNF Inhibitors Among Medicare Beneficiaries",
+    "org": "Journal of General Internal Medicine",
+    "year": 2018,
+    "url": "https://rd.springer.com/content/pdf/10.1007/s11606-018-4698-x.pdf",
+    "evidence": "research",
+    "verified": true,
+    "supports": "Industry payments associated with higher prescribing of branded drugs (association, not proven cause)"
+  },
+  {
+    "id": "open-payments-search",
+    "title": "CMS Open Payments database",
+    "org": "Centers for Medicare & Medicaid Services",
+    "year": null,
+    "url": "https://openpaymentsdata.cms.gov/",
+    "evidence": "research",
+    "verified": true,
+    "supports": "Patients can look up payments to their own clinician"
+  },
+  {
+    "id": "icd-review-patel-2022",
+    "title": "Irritant Contact Dermatitis: a Review",
+    "org": "Current Dermatology Reports",
+    "year": 2022,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8989112",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Irritant contact dermatitis is the most common contact dermatitis; no confirmatory test; dose and duration of exposure drive it"
+  },
+  {
+    "id": "icd-acd-table",
+    "title": "Differences between irritant contact dermatitis and allergic contact dermatitis (table)",
+    "org": "Drug Safety Case Reports",
+    "year": 2016,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5120621/",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Irritant: direct, dose-related, non-immune. Allergic: type IV T-cell delayed reaction, patch-test positive"
+  },
+  {
+    "id": "ad-contact-jaci-2013",
+    "title": "Atopic dermatitis results in intrinsic barrier and immune abnormalities: implications for contact dermatitis",
+    "org": "Journal of Allergy and Clinical Immunology",
+    "year": 2013,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4281264",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Irritant and allergic contact dermatitis are common in people with atopic dermatitis and can look like it"
+  },
+  {
+    "id": "dermnet-roat",
+    "title": "Open application test (ROAT)",
+    "org": "DermNet",
+    "year": null,
+    "url": "https://dermnetnz.org/topics/open-application-test",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Patient-run test for delayed allergy to a leave-on product; hairless skin without dermatitis; inner forearm or elbow crease; not while on oral antihistamines, steroids or immune modulators; no steroid or calcineurin creams on the site; fast reaction suggests irritant, delayed suggests allergy; positive result means formal patch testing"
+  },
+  {
+    "id": "roat-standardization",
+    "title": "Practical suggestions to improve standardization of repeated open application testing (ROAT)",
+    "org": "Postepy Dermatologii i Alergologii",
+    "year": 2022,
+    "url": "https://www.termedia.pl/doi/10.5114/ada.2021.102850",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Standard area and amount for ROAT; ROAT better reflects real-life exposure than patch tests"
+  },
+  {
+    "id": "sd-treatment-review",
+    "title": "Treatment of seborrheic dermatitis: a comprehensive review",
+    "org": "Journal of Dermatological Treatment",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29737895/",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Seborrheic dermatitis is an inflammatory response to Malassezia; topical antifungals are the most common treatment; long-term maintenance"
+  },
+  {
+    "id": "cochrane-sd-bmj",
+    "title": "Seborrhoeic dermatitis of the scalp (systematic review)",
+    "org": "BMJ Clinical Evidence",
+    "year": null,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4445675",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Ketoconazole improves scalp seborrheic dermatitis and works as maintenance; evidence for zinc pyrithione is weaker",
+    "note": "Use this to keep zinc pyrithione claims honest: widely used, market leader, thinner trial evidence than ketoconazole"
+  },
+  {
+    "id": "ketoconazole-sd-review",
+    "title": "Ketoconazole Shampoo for Seborrheic Dermatitis of the Scalp: A Narrative Review",
+    "org": "Cureus",
+    "year": 2024,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11416180/",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Ketoconazole shampoo is safe and effective with low relapse"
+  },
+  {
+    "id": "sd-formulation-review",
+    "title": "Seborrheic dermatitis: topical therapeutics and formulation design",
+    "org": "European Journal of Pharmaceutics and Biopharmaceutics",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36842718/",
+    "evidence": "research",
+    "verified": true,
+    "supports": "Zinc pyrithione products are market leaders for seborrheic dermatitis; targets Malassezia, inflammation, sebum, barrier"
+  },
+  {
+    "id": "mf-review-2025",
+    "title": "Malassezia Folliculitis: An Underdiagnosed Mimicker of Acneiform Eruptions",
+    "org": "Journal of Fungi",
+    "year": 2025,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12471122/",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Frequently misdiagnosed; diagnosed with dermoscopy, KOH preparation, Wood's lamp, response to antifungals; humidity and occlusion promote overgrowth"
+  },
+  {
+    "id": "mf-koh-review",
+    "title": "Pityrosporum folliculitis in immunocompetent patients: review of clinical characteristics and outcomes",
+    "org": "PMC",
+    "year": 2022,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9750048",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "KOH smear of scrapings can reveal yeast; most properly diagnosed cases respond fully to antifungals"
+  },
+  {
+    "id": "tinea-incognito-review",
+    "title": "Tinea Incognito: Challenges in Diagnosis and Management",
+    "org": "Journal of Clinical Medicine",
+    "year": 2024,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11172699/",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Steroids and calcineurin inhibitors (tacrolimus, pimecrolimus) can mask a fungal infection so it looks like eczema or seborrheic dermatitis, delaying correct treatment"
+  },
+  {
+    "id": "nea-moisturizing",
+    "title": "Moisturizing for Eczema",
+    "org": "National Eczema Association",
+    "year": null,
+    "url": "https://nationaleczema.org/eczema/treatment/moisturizing/",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Patient-facing moisturizing guide: types, order, timing, Seal of Acceptance products"
+  },
+  {
+    "id": "nea-fact-sheets",
+    "title": "Patient Fact Sheets",
+    "org": "National Eczema Association",
+    "year": null,
+    "url": "https://nationaleczema.org/eczema/patient-fact-sheets/",
+    "evidence": "clinical",
+    "verified": true,
+    "supports": "Further reading"
+  },
+  {
+    "id": "founder-record",
+    "title": "Founder care record",
+    "org": "Dan Benner",
+    "year": 2026,
+    "url": "",
+    "evidence": "observed",
+    "verified": true,
+    "supports": "7+ dermatologists, repeat visits, 8+ years: no moisturization strategy, no irritant vs allergen distinction, no OTC antifungal maintenance offered"
+  }
+]
